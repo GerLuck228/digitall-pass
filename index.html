@@ -183,17 +183,22 @@
       height: 100%;
     }
 
-    .photo-stage.has-photo .upload-label {
+       .photo-stage.has-photo .upload-label {
       display: none;
     }
 
     .actions {
       flex: 0 0 auto;
       padding: 12px 16px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 12px !important;
+      row-gap: 12px !important;
       background: var(--bg);
+    }
+
+    .actions > * + * {
+      margin-top: 12px !important;
     }
 
     .btn-primary,
@@ -227,6 +232,7 @@
       background: #fff;
       color: var(--blue);
     }
+
 
     .requisites {
       padding: 8px 16px 24px;
