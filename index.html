@@ -836,8 +836,8 @@
     presentBtn.addEventListener("click", () => {
       const data = getSavedRequisites();
       const code = data.ticket || "482910";
-      document.getElementById("sheetTitle").textContent = data.name || "Пропуск гостя";
-      document.getElementById("sheetSub").textContent = data.title || "Покажите код охране на входе";
+      document.getElementById("sheetTitle").textContent = data.name || "Удостоверение личности";
+      document.getElementById("sheetSub").textContent = data.title || "Покажите QR-код сотруднику";
       document.getElementById("sheetCode").textContent = code;
       renderOfflineQr(`${data.name || ""}|${data.title || ""}|${code}`);
       sheetBackdrop.classList.add("open");
